@@ -24,6 +24,6 @@ Just Another Angel Ring Mod adds a simple Angel Ring to the game for Minecraft 2
 [[dependencies.${mod_id}]]
     modId="curios"
     type="required"
-    versionRange="[15.0.0-beta.2+26.1.2,)"
+    versionRange="[16.0.0+26.2,)"
     ordering="NONE"
     side="BOTH"
